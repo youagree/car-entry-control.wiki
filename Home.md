@@ -1,1 +1,1 @@
-Welcome to the human-entry-control wiki!
+* [REST_API](https://github.com/youagree/human-entry-control/wiki/REST-API)
