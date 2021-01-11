@@ -1,1 +1,2 @@
 * [REST_API](https://github.com/youagree/human-entry-control/wiki/REST-API)
+* [ASCII Modbus over Serial (резервный вариант приема событий с устройств СКУД)](https://github.com/youagree/human-entry-control/wiki/ASCII-Modbus)
