@@ -2,4 +2,4 @@
 
 Контроллеры по считыванию RFID обращаются на сервер 10.188.113.254 по протоколу HTTP/1.1, пересылают в теле запроса json-строку с указанием адреса устройства и метки. В случае нахождения метки в БД сервер посылает ответ 200 OK, в противном случае 401 Forbidden.
 
-![Схема](https://drive.google.com/file/d/1GXDxuDFIsJ9mqLHeIw_nFh98GC-KtJNd/view?usp=sharing)
+[Схема](https://drive.google.com/file/d/1GXDxuDFIsJ9mqLHeIw_nFh98GC-KtJNd/view?usp=sharing)
