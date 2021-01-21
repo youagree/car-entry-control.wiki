@@ -1,6 +1,7 @@
 ## Посылка события
 
 **POST /v1/events/**
+
 Content-Type: application/json
 
 ```json
