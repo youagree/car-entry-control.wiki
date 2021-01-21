@@ -1,6 +1,8 @@
 ## Посылка события
 
 **POST /v1/events/**
+Content-Type: application/json
+
 ```json
 {
    "device_id": 1,
