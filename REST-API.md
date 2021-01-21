@@ -15,7 +15,7 @@ Content-Type: application/json
 ответ:
 успех(нашли соотв метку в бд)
 
-200 OK
+HTTP/1.1 200 OK
 
 тело
 ```
@@ -25,6 +25,6 @@ Content-Type: application/json
 
 нет записи в бд:
 
-401 Unauthorized
+HTTP/1.1 401 Unauthorized
 
 // TODO задокументировать остальные ресты (на получение/апдейт меток/сотрудников)
