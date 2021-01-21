@@ -25,6 +25,6 @@ Content-Type: application/json
 
 нет записи в бд:
 
-401 Forbidden
+401 Unauthorized
 
 // TODO задокументировать остальные ресты (на получение/апдейт меток/сотрудников)
