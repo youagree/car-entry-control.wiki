@@ -2,8 +2,10 @@
 
 **POST /v1/events/**
 
+выставить хедер
 Content-Type: application/json
 
+в теле запроса
 ```json
 {
    "device_id": 1,
